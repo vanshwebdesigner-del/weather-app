@@ -1,0 +1,63 @@
+*{
+    font-size: 1rem;
+}
+body{
+    z-index: 1;
+    height: 100%;
+}
+img{
+    width: 100%;
+    z-index: -1 !important;   
+    object-fit: cover;
+    position: fixed;
+    height: 100%;
+}
+input{
+    width: 15%;
+    font-weight: 700;
+    margin-top: 10vh;
+    border-radius: 0 10px 0 10px;
+    padding: 5px 15px;
+    border: none;
+    box-shadow: 2px 1px 5px 5px rgba(0, 0, 0, 0.178);
+}
+.first{
+   text-align: center;
+}
+button{
+    padding: 5px 15px;
+    border-radius: 12px;
+    border-style: none;
+    box-shadow: 2px 1px 5px 5px rgba(0, 0, 0, 0.178);
+}
+.cityname{
+    margin-top: 40px;
+    line-height: 6px;
+    color: whitesmoke;
+}
+.cityname span{
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+.cityname p{
+    font-weight: 800;
+    font-size: 1rem;
+}
+.temp{
+    height: 5px;
+    font-size: 6rem;
+    color: whitesmoke;
+    font-weight: 700;
+}
+.main-temp{
+    margin-top: 30vh;
+    color: whitesmoke;
+    font-weight: 700;
+    line-height: 10px;
+}
+.main-temp p{
+    font-size: 2rem;
+}
+.main-temp span{
+    font-size: 1.6rem;
+}
