@@ -1,5 +1,5 @@
 let apiKey = "7ef913f089a64d299dc214938261111"
-let baseURL = "https://api.weatherapi.com/v1/current.json"
+let baseURL =  "https://api.weatherapi.com/v1/forecast.json"
 
 const Input = document.querySelector('input')
 const btn = document.querySelector('button')
@@ -29,7 +29,7 @@ function searchWeather(){
  if (currentInput === "") {
     alert('plz enter city name')
  }else{
-    let weatherURL = baseURL + "?key=" + apiKey + "&q=" + currentInput + "&aqi=no"
+    let weatherURL = baseURL + "?key=" + apiKey + "&q=" + currentInput + "&aqi=no" + "&days=1"
     console.log(weatherURL)
     const newURL = fetch(weatherURL)  
     const newResponse = newURL.then(response => response.json())// जब fetch() अपना वादा पूरा कर लेता है (यानी सर्ver से रिस्पॉन्स आ जाता है), तब उस डेटा का आगे क्या करना है, यह .then() तय करता है।
@@ -49,8 +49,8 @@ newTemp.textContent = data.current.temp_c + "°C"
 
 condition.textContent = data.current.condition.text
 
-tempLow.textContent = data.current.temp_c + "°C"
-tempHigh.textContent = data.current.temp_c + "°C"
+tempLow.textContent = data.forecast.forecastday[0].day.mintemp_c + "°C"
+tempHigh.textContent = data.forecast.forecastday[0].day.maxtemp_c + "°C"
     })
  }
 }
